@@ -275,6 +275,3 @@ Deploys as an edge worker (Cloudflare-compatible).
 
 MIT — build, remix, ship.
 
----
-
-**Made with ❤️ using Lovable.**
